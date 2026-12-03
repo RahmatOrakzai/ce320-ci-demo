@@ -1,0 +1,8 @@
+# build output
+build/
+.gradle/
+*.class
+# personal IDE settings
+.idea/
+*.iml
+.vscode/
