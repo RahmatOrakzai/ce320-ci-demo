@@ -30,7 +30,7 @@ public class BankAccount {
 
     private void addInterestUpTo(int day) {
         int days = day - dayLastOp;
-        interestEarned += days * interestRate * balance ;
+        interestEarned += days * interestRate * (balance +1) ;
         dayLastOp = day;
     }
 }
